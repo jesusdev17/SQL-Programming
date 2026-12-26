@@ -1,0 +1,18 @@
+# Archivos de base de datos y backups
+*.bak
+*.trn
+*.mdf
+*.ldf
+
+# Entorno y secretos
+.env
+.env.*
+
+# Editor y sistema operativo
+.vscode/
+.idea/
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
